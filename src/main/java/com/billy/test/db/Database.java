@@ -14,7 +14,7 @@ public final class Database {
             synchronized (Database.class) {
                 if (db == null) {
                     db = DBMaker
-                            .fileDB("database.db")
+                            .fileDB("database.prueba.db")
                             .fileMmapEnableIfSupported()
                             .closeOnJvmShutdown()   // ✅ cierra al terminar
                             .make();
